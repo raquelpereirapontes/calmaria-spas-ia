@@ -1,0 +1,10 @@
+flowchart LR
+    A["⚠️ Alerta de degradação<br/>(CTR, score, drift, incidente)"] --> B["1. Fallback<br/>mais populares com diversidade<br/>ou modelo anterior via feature flag"]
+    B --> C["2. Coleta de dados novos<br/>traces do Langfuse, feedback,<br/>agendamentos recentes"]
+    C --> D["3. Ajuste<br/>retreino, prompt, regras,<br/>features ou thresholds"]
+    D --> E["4. Shadow mode<br/>novo modelo em paralelo,<br/>sem exibir"]
+    E --> F["5. Teste A/B<br/>novo x atual"]
+    F --> G["6. Rollout gradual<br/>1% → 5% → 10% → 20% → 100%"]
+    G --> H["Monitoramento contínuo"]
+    H -- nova degradação --> A
+    F -- não superou o atual --> D

@@ -1,0 +1,9 @@
+flowchart TD
+    T(["Trace · session_id, user_id, tags, metadata propagados"]) --> R["SPAN assistente-recomendacao-pipeline<br/>input: pergunta · output: resposta"]
+    R --> A["SPAN load-dataset<br/>input: dataset_path · output: pergunta"]
+    R --> B["SPAN preprocessing<br/>input/output: pergunta · metadata: comprimento"]
+    R --> C["SPAN load-prompt<br/>input: prompts/assistente_calmaria.md · output: texto do prompt"]
+    R --> D["GENERATION resposta-assistente<br/>modelo gpt-4o-mini · tokens in/out · custo · latência"]
+    T2(["Trace experimento-prompts"]) --> E["SPAN run-baseline"] & F["SPAN run-improved"]
+    E --> E1["load-prompt (baseline)"] & E2["GENERATION resposta-baseline"]
+    F --> F1["load-prompt (improved)"] & F2["GENERATION resposta-improved"]

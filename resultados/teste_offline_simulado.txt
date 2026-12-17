@@ -1,0 +1,22 @@
+SIMULAÇÃO OFFLINE (MODO_OFFLINE=1): cliente OpenAI simulado e Langfuse sem chaves. Valida o fluxo do código; NÃO são resultados reais.
+
+=== pipeline_assistente.py ===
+Auth check failed: Client not properly initialized. Error: Langfuse client is not initialized
+ATENÇÃO: Langfuse sem autenticação (verifique o .env). Os traces não serão enviados.
+
+[Parte A] Pergunta: Quero uma massagem relaxante para aliviar dor nas costas
+Resposta: Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180.
+
+[Parte B] Pergunta: Quero uma massagem relaxante para aliviar dor nas costas
+- baseline: Temos vários tratamentos disponíveis. Entre em contato para mais informações.
+- improved: Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180. Próximo passo: posso reservar um horário para você?
+
+=== avaliacao_assistente.py ===
+Acurácia de intenção: 90%
+  erro id 9: esperado agendar_horario, previsto recomendar_tratamento
+Score médio do juiz: 3.3 (após fallback: 5.0)
+Severidades: {'ok': 6, 'critical': 4}
+Fallbacks aplicados: 4
+Categorias mais frequentes nos casos críticos: {'spa_day': 1, 'terapia_alternativa': 1, 'capilar': 1, 'massagem': 1}
+
+Resultados salvos em /home/claude/cs/proj/resultados/avaliacao_resultados_offline_simulado.json e /home/claude/cs/proj/resultados/avaliacao_resultados_offline_simulado.md

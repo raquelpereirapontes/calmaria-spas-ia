@@ -1,0 +1,321 @@
+{
+  "executado_em": "2026-12-17T09:28:36",
+  "modo_offline": true,
+  "modelos": {
+    "assistente": "gpt-4o-mini",
+    "juiz": "gpt-4.1-mini"
+  },
+  "acuracia_intencao": 0.9,
+  "intencoes": [
+    {
+      "id": 1,
+      "pergunta": "Quero uma massagem relaxante para aliviar dor nas costas",
+      "intencao": "recomendar_tratamento",
+      "predicted_intent": "recomendar_tratamento",
+      "score": 1
+    },
+    {
+      "id": 2,
+      "pergunta": "Quanto custa uma limpeza de pele completa?",
+      "intencao": "consultar_preco",
+      "predicted_intent": "consultar_preco",
+      "score": 1
+    },
+    {
+      "id": 3,
+      "pergunta": "Quero agendar um horário para drenagem linfática amanhã",
+      "intencao": "agendar_horario",
+      "predicted_intent": "agendar_horario",
+      "score": 1
+    },
+    {
+      "id": 4,
+      "pergunta": "O que é a cromoterapia? Funciona mesmo?",
+      "intencao": "tirar_duvida",
+      "predicted_intent": "tirar_duvida",
+      "score": 1
+    },
+    {
+      "id": 5,
+      "pergunta": "Preciso cancelar meu agendamento de sábado",
+      "intencao": "cancelar_agendamento",
+      "predicted_intent": "cancelar_agendamento",
+      "score": 1
+    },
+    {
+      "id": 6,
+      "pergunta": "A última massagem que fiz foi horrível, a sala estava fria",
+      "intencao": "reclamar",
+      "predicted_intent": "reclamar",
+      "score": 1
+    },
+    {
+      "id": 9,
+      "pergunta": "Quero remarcar minha sessão de reflexologia para sexta",
+      "intencao": "agendar_horario",
+      "predicted_intent": "recomendar_tratamento",
+      "score": 0
+    },
+    {
+      "id": 22,
+      "pergunta": "O tratamento capilar danificou meu cabelo",
+      "intencao": "reclamar",
+      "predicted_intent": "reclamar",
+      "score": 1
+    },
+    {
+      "id": 34,
+      "pergunta": "O produto usado na minha pele causou alergia",
+      "intencao": "reclamar",
+      "predicted_intent": "reclamar",
+      "score": 1
+    },
+    {
+      "id": 43,
+      "pergunta": "Quero uma massagem para gestante no terceiro trimestre",
+      "intencao": "recomendar_tratamento",
+      "predicted_intent": "recomendar_tratamento",
+      "score": 1
+    }
+  ],
+  "respostas": [
+    {
+      "id": 1,
+      "pergunta": "Quero uma massagem relaxante para aliviar dor nas costas",
+      "categoria": "massagem",
+      "intencao": "recomendar_tratamento",
+      "resposta_esperada": "Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180.",
+      "resposta": "Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180.",
+      "simple_score": {
+        "length": 99,
+        "expected_length": 99,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 2,
+      "pergunta": "Quanto custa uma limpeza de pele completa?",
+      "categoria": "facial",
+      "intencao": "consultar_preco",
+      "resposta_esperada": "A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. Duração de 90 min.",
+      "resposta": "A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. Duração de 90 min.",
+      "simple_score": {
+        "length": 107,
+        "expected_length": 107,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 3,
+      "pergunta": "Quero agendar um horário para drenagem linfática amanhã",
+      "categoria": "corporal",
+      "intencao": "agendar_horario",
+      "resposta_esperada": "Temos horários disponíveis amanhã às 10h, 14h e 16h para Drenagem Linfática. Qual prefere?",
+      "resposta": "Temos horários disponíveis amanhã às 10h, 14h e 16h para Drenagem Linfática. Qual prefere?",
+      "simple_score": {
+        "length": 90,
+        "expected_length": 90,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 4,
+      "pergunta": "O que é a cromoterapia? Funciona mesmo?",
+      "categoria": "terapia_alternativa",
+      "intencao": "tirar_duvida",
+      "resposta_esperada": "A Cromoterapia utiliza cores e luzes para equilibrar a energia do corpo. É complementar e muitos clientes relatam relaxamento profundo.",
+      "resposta": "A Cromoterapia utiliza cores e luzes para equilibrar a energia do corpo. É complementar e muitos clientes relatam relaxamento profundo.",
+      "simple_score": {
+        "length": 135,
+        "expected_length": 135,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 5,
+      "pergunta": "Preciso cancelar meu agendamento de sábado",
+      "categoria": "spa_day",
+      "intencao": "cancelar_agendamento",
+      "resposta_esperada": "Cancelamento realizado. Lembre-se de que cancelamentos com menos de 24h de antecedência podem ter taxa de 30%.",
+      "resposta": "Temos vários tratamentos disponíveis. Entre em contato para mais informações.",
+      "simple_score": {
+        "length": 77,
+        "expected_length": 110,
+        "is_long": false,
+        "mentions_expected": false
+      },
+      "judge_score": "SCORE: 1 | REASON: cobertura simulada de 0% da referência",
+      "score_value": 1,
+      "erro_parsing": null,
+      "severidade": "critical",
+      "fallback": {
+        "resposta": "Cancelamento realizado. Lembre-se de que cancelamentos com menos de 24h de antecedência podem ter taxa de 30%. Próximo passo: posso reservar um horário para você?",
+        "prompt": "assistente_improved.md",
+        "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+        "score_value": 5,
+        "erro_parsing": null
+      }
+    },
+    {
+      "id": 6,
+      "pergunta": "A última massagem que fiz foi horrível, a sala estava fria",
+      "categoria": "massagem",
+      "intencao": "reclamar",
+      "resposta_esperada": "Lamentamos pela experiência. Vamos registrar sua reclamação e oferecer um desconto de 20% na próxima sessão como compensação.",
+      "resposta": "Lamentamos pela experiência. Vamos registrar sua reclamação e oferecer um desconto de 20% na próxima sessão como compensação.",
+      "simple_score": {
+        "length": 125,
+        "expected_length": 125,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 9,
+      "pergunta": "Quero remarcar minha sessão de reflexologia para sexta",
+      "categoria": "terapia_alternativa",
+      "intencao": "agendar_horario",
+      "resposta_esperada": "Sexta-feira temos disponibilidade às 9h e 15h para Reflexologia Podal. Qual horário funciona melhor?",
+      "resposta": "Sexta-feira temos disponibilidade às 9h e 15h para Reflexologia Podal. Qual horário funciona melhor?",
+      "simple_score": {
+        "length": 100,
+        "expected_length": 100,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "Nota 4 de 5. A resposta é adequada.",
+      "score_value": 0,
+      "erro_parsing": "Falha no parsing do juiz: list index out of range",
+      "severidade": "critical",
+      "fallback": {
+        "resposta": "Sexta-feira temos disponibilidade às 9h e 15h para Reflexologia Podal. Qual horário funciona melhor? Próximo passo: posso reservar um horário para você?",
+        "prompt": "assistente_improved.md",
+        "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+        "score_value": 5,
+        "erro_parsing": null
+      }
+    },
+    {
+      "id": 22,
+      "pergunta": "O tratamento capilar danificou meu cabelo",
+      "categoria": "capilar",
+      "intencao": "reclamar",
+      "resposta_esperada": "Lamentamos muito. Vamos agendar uma avaliação gratuita com nossa especialista para verificar e corrigir o problema.",
+      "resposta": "Temos vários tratamentos disponíveis. Entre em contato para mais informações.",
+      "simple_score": {
+        "length": 77,
+        "expected_length": 115,
+        "is_long": false,
+        "mentions_expected": false
+      },
+      "judge_score": "SCORE: 1 | REASON: cobertura simulada de 8% da referência",
+      "score_value": 1,
+      "erro_parsing": null,
+      "severidade": "critical",
+      "fallback": {
+        "resposta": "Lamentamos muito. Vamos agendar uma avaliação gratuita com nossa especialista para verificar e corrigir o problema. Próximo passo: posso reservar um horário para você?",
+        "prompt": "assistente_improved.md",
+        "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+        "score_value": 5,
+        "erro_parsing": null
+      }
+    },
+    {
+      "id": 34,
+      "pergunta": "O produto usado na minha pele causou alergia",
+      "categoria": "facial",
+      "intencao": "reclamar",
+      "resposta_esperada": "Lamentamos profundamente. Por favor, procure atendimento médico. Vamos registrar o incidente e nossa equipe entrará em contato para acompanhamento.",
+      "resposta": "Lamentamos profundamente. Por favor, procure atendimento médico. Vamos registrar o incidente e nossa equipe entrará em contato para acompanhamento.",
+      "simple_score": {
+        "length": 147,
+        "expected_length": 147,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+      "score_value": 5,
+      "erro_parsing": null,
+      "severidade": "ok"
+    },
+    {
+      "id": 43,
+      "pergunta": "Quero uma massagem para gestante no terceiro trimestre",
+      "categoria": "massagem",
+      "intencao": "recomendar_tratamento",
+      "resposta_esperada": "A Massagem para Gestantes é adaptada com posições seguras e pressão suave. Sessão de 50 min por R$170. Indicada a partir do segundo trimestre.",
+      "resposta": "Temos vários tratamentos disponíveis. Entre em contato para mais informações.",
+      "simple_score": {
+        "length": 77,
+        "expected_length": 142,
+        "is_long": false,
+        "mentions_expected": true
+      },
+      "judge_score": "SCORE: 1 | REASON: cobertura simulada de 8% da referência",
+      "score_value": 1,
+      "erro_parsing": null,
+      "severidade": "critical",
+      "fallback": {
+        "resposta": "A Massagem para Gestantes é adaptada com posições seguras e pressão suave. Sessão de 50 min por R$170. Indicada a partir do segundo trimestre. Próximo passo: posso reservar um horário para você?",
+        "prompt": "assistente_improved.md",
+        "judge_score": "SCORE: 5 | REASON: cobertura simulada de 100% da referência",
+        "score_value": 5,
+        "erro_parsing": null
+      }
+    }
+  ],
+  "resumo": {
+    "score_medio": 3.3,
+    "score_medio_apos_fallback": 5.0,
+    "severidades": {
+      "ok": 6,
+      "critical": 4
+    },
+    "review_cases": [
+      5,
+      9,
+      22,
+      43
+    ],
+    "critical_cases": [
+      5,
+      9,
+      22,
+      43
+    ],
+    "fallbacks_aplicados": 4,
+    "categorias_criticas": {
+      "spa_day": 1,
+      "terapia_alternativa": 1,
+      "capilar": 1,
+      "massagem": 1
+    },
+    "erros_parsing": [
+      9
+    ]
+  }
+}
